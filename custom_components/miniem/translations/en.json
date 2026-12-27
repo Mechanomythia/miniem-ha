@@ -20,6 +20,35 @@
       "single_instance_allowed": "Miniem is already set up."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Connect a device",
+        "description": "Makes a long-lived access token for a device that scans, such as the Rabbit R1, and shows it with the address as one QR code. The token acts as you.",
+        "data": {
+          "address": "Address of this Home Assistant",
+          "name": "Name of the token"
+        },
+        "data_description": {
+          "address": "Must be https, and one the device can reach.",
+          "name": "The token is listed under this name in your profile, under Security. Delete it there to cut the device off."
+        }
+      },
+      "scan": {
+        "title": "Scan this code",
+        "description": "Rabbit R1: HOUSE \u2192 SCAN QR CODE. Whoever scans this gets into your Home Assistant as you, so don't share a picture of it. It is shown once; the token is listed as {name} in your profile, under Security.",
+        "data": {
+          "code": "Address and token"
+        }
+      }
+    },
+    "error": {
+      "bad_address": "That is not an https address.",
+      "no_name": "Give the token a name.",
+      "name_taken": "You already have a token with this name. Choose another, or delete that one in your profile, under Security.",
+      "no_user": "Home Assistant did not say who is signed in. Open this from the web page or the app."
+    }
+  },
   "services": {
     "show_card": {
       "name": "Show card",
