@@ -17,6 +17,13 @@ sliders, selects, live entity states and camera images. Pressing a button fires 
 3. In the launcher, swipe up and fill in this Home Assistant's address and a long-lived
    access token (*your profile → Security*). The phone then appears as a device here.
 
+## Connect a device with a QR code
+
+*Settings → Devices & services → Miniem → Configure* makes a long-lived access token and
+shows it with this Home Assistant's address as one QR code: the address, a space, the token.
+On the Rabbit R1: **HOUSE** → **SCAN QR CODE**. The address must be https. The token acts as
+whoever made it; delete it in *your profile → Security* to cut the device off.
+
 ## Actions
 
 ### `miniem.show_card`

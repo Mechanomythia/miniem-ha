@@ -4,6 +4,11 @@ DOMAIN = "miniem"
 EVENT_ACTION = "miniem_action"
 
 CONF_SERVICE_ACCOUNT = "service_account"
+CONF_ADDRESS = "address"
+CONF_NAME = "name"
+
+DEFAULT_NAME = "Rabbit R1"
+TOKEN_LIFESPAN_DAYS = 3650
 
 STORAGE_KEY = "miniem"
 STORAGE_VERSION = 1
